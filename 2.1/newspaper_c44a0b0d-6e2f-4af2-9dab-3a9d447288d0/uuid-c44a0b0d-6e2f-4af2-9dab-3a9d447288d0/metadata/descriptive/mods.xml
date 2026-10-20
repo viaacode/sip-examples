@@ -8,7 +8,7 @@
     <mods:title xml:lang="fr">Journal Indépendant: Le Chat Blanc</mods:title>
   </mods:titleInfo>
   <mods:identifier>uuid-e6a138e5-a0fc-41d3-a912-9491a3502f57</mods:identifier>
-  <mods:typeOfResource>newspaper edition</mods:typeOfResource>
+  <mods:typeOfResource>Newspaper Edition</mods:typeOfResource>
   <mods:genre xml:lang="en">newspaper</mods:genre>
   <mods:genre xml:lang="en">amateur newspapers</mods:genre>
   <mods:originInfo>
