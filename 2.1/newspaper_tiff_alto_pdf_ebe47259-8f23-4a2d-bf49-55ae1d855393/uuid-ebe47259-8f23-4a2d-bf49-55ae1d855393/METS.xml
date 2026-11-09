@@ -27,7 +27,7 @@
     <!-- ref to the PREMIS metadata about IE/package -->
     <amdSec>
         <digiprovMD ID="uuid-06efacfd-cc03-4e8f-b98a-e17b9e7eee1e">
-            <mdRef LOCTYPE="URL" MDTYPE="PREMIS" xlink:type="simple" xlink:href="./metadata/preservation/premis.xml" MIMETYPE="text/xml" SIZE="7438" CREATED="2022-02-16T10:01:15.014+02:00" CHECKSUM="aa95803664951491c015b64a3c6346cd" CHECKSUMTYPE="MD5"/>
+            <mdRef LOCTYPE="URL" MDTYPE="PREMIS" xlink:type="simple" xlink:href="./metadata/preservation/premis.xml" MIMETYPE="text/xml" SIZE="7666" CREATED="2022-02-16T10:01:15.014+02:00" CHECKSUM="8fabfb697c81e7a4d3b8944185f4b073" CHECKSUMTYPE="MD5"/>
         </digiprovMD>
     </amdSec>
 
