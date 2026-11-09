@@ -11,6 +11,8 @@
   <mods:typeOfResource>Newspaper Edition</mods:typeOfResource>
   <mods:genre xml:lang="en">newspaper</mods:genre>
   <mods:genre xml:lang="en">amateur newspapers</mods:genre>
+  <mods:genre xml:lang="nl">krant</mods:genre>
+  <mods:genre xml:lang="nl">amateurkrant</mods:genre>
   <mods:originInfo>
     <mods:issuance>serial</mods:issuance>
     <mods:dateIssued encoding="edtf">2022-08-02</mods:dateIssued>
