@@ -16,7 +16,7 @@
   <mods:originInfo>
     <mods:issuance>serial</mods:issuance>
     <mods:dateIssued encoding="edtf">2022-08-02</mods:dateIssued>
-    <mods:dateCreated encoding="edtf">XXXX</mods:dateCreated>
+    <mods:dateCreated encoding="edtf">XXXX-XX-XX</mods:dateCreated>
     <mods:place>
       <mods:placeTerm type="text" xml:lang="en">Ghent, Belgium</mods:placeTerm>
       <mods:placeTerm type="text" xml:lang="nl">Gent, België</mods:placeTerm>

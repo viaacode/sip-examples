@@ -15,7 +15,7 @@
   <mods:genre xml:lang="nl">amateurkrant</mods:genre>
   <mods:originInfo>
     <mods:issuance>serial</mods:issuance>
-    <mods:dateIssued encoding="edtf">XXXX</mods:dateIssued>
+    <mods:dateIssued encoding="edtf">XXXX-XX-XX</mods:dateIssued>
     <mods:dateCreated encoding="edtf">2022-07-02</mods:dateCreated>
     <mods:place>
       <mods:placeTerm type="text" xml:lang="en">Ghent, Belgium</mods:placeTerm>
