@@ -34,6 +34,9 @@
     <mods:geographic xml:lang="nl">Gent</mods:geographic>
     <mods:geographic xml:lang="fr">Gand</mods:geographic>
   </mods:subject>
+  <mods:relatedItem type="series">
+    <mods:identifier type="abraham_id" typeURI="https://anet.be">c:bnc:99999</mods:identifier>
+  </mods:relatedItem>
   <mods:physicalDescription>
     <mods:form>print</mods:form>
     <mods:extent unit="pages">3</mods:extent>
