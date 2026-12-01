@@ -8,13 +8,15 @@
     <mods:title xml:lang="fr">Journal Indépendant: Le Chat Blanc</mods:title>
   </mods:titleInfo>
   <mods:identifier>uuid-e6a138e5-a0fc-41d3-a912-9491a3502f57</mods:identifier>
-  <mods:typeOfResource>newspaper edition</mods:typeOfResource>
+  <mods:typeOfResource>Newspaper Edition</mods:typeOfResource>
   <mods:genre xml:lang="en">newspaper</mods:genre>
   <mods:genre xml:lang="en">amateur newspapers</mods:genre>
+  <mods:genre xml:lang="nl">krant</mods:genre>
+  <mods:genre xml:lang="nl">amateurkrant</mods:genre>
   <mods:originInfo>
     <mods:issuance>serial</mods:issuance>
     <mods:dateIssued encoding="edtf">2022-08-02</mods:dateIssued>
-    <mods:dateCreated encoding="edtf">XXXX</mods:dateCreated>
+    <mods:dateCreated encoding="edtf">XXXX-XX-XX</mods:dateCreated>
     <mods:place>
       <mods:placeTerm type="text" xml:lang="en">Ghent, Belgium</mods:placeTerm>
       <mods:placeTerm type="text" xml:lang="nl">Gent, België</mods:placeTerm>
@@ -34,7 +36,6 @@
   </mods:subject>
   <mods:relatedItem type="series">
     <mods:identifier type="abraham_id" typeURI="https://anet.be">c:bnc:99999</mods:identifier>
-    <mods:identifier type="abraham_uri" typeURI="https://anet.be">https://anet.be/record/opacbnc/c:bnc:99999/N</mods:identifier>
   </mods:relatedItem>
   <mods:physicalDescription>
     <mods:form>print</mods:form>

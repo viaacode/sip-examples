@@ -8,6 +8,10 @@
       <premis:objectIdentifierType>UUID</premis:objectIdentifierType>
       <premis:objectIdentifierValue>uuid-e6a138e5-a0fc-41d3-a912-9491a3502f57</premis:objectIdentifierValue>
     </premis:objectIdentifier>
+    <premis:objectIdentifier>
+      <premis:objectIdentifierType>MEEMOO-LOCAL-ID</premis:objectIdentifierType>
+      <premis:objectIdentifierValue>CHATBLANC_2022_001</premis:objectIdentifierValue>
+    </premis:objectIdentifier>
 
     <!-- relationship with representation 1: TIFFs -->
     <premis:relationship>

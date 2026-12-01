@@ -21,13 +21,13 @@
 
     <!-- ref to descriptive metadata about IE (newspaper edition): MODS format -->
     <dmdSec ID="uuid-a4440db5-87f9-45af-819a-b966ca7f10fa" CREATED="2022-02-16T10:01:15.014+02:00">
-        <mdRef LOCTYPE="URL" MDTYPE="MODS" xlink:type="simple" xlink:href="./metadata/descriptive/mods.xml" MIMETYPE="text/xml" SIZE="2121" CREATED="2022-02-16T10:01:15.014+02:00" CHECKSUM="2a219ce7a4bb667dfa86f1cb65c252f7" CHECKSUMTYPE="MD5"/>
+        <mdRef LOCTYPE="URL" MDTYPE="MODS" xlink:type="simple" xlink:href="./metadata/descriptive/mods.xml" MIMETYPE="text/xml" SIZE="2099" CREATED="2022-02-16T10:01:15.014+02:00" CHECKSUM="a421467100e358605ca897ddbaedea7e" CHECKSUMTYPE="MD5"/>
     </dmdSec>
 
     <!-- ref to the PREMIS metadata about IE/package -->
     <amdSec>
         <digiprovMD ID="uuid-06efacfd-cc03-4e8f-b98a-e17b9e7eee1e">
-            <mdRef LOCTYPE="URL" MDTYPE="PREMIS" xlink:type="simple" xlink:href="./metadata/preservation/premis.xml" MIMETYPE="text/xml" SIZE="4525" CREATED="2022-02-16T10:01:15.014+02:00" CHECKSUM="5a685a58f764f51cd77d9f17123fb9ed" CHECKSUMTYPE="MD5"/>
+            <mdRef LOCTYPE="URL" MDTYPE="PREMIS" xlink:type="simple" xlink:href="./metadata/preservation/premis.xml" MIMETYPE="text/xml" SIZE="4753" CREATED="2022-02-16T10:01:15.014+02:00" CHECKSUM="5970d14bb9721eec4feb9a72d33aa773" CHECKSUMTYPE="MD5"/>
         </digiprovMD>
     </amdSec>
 

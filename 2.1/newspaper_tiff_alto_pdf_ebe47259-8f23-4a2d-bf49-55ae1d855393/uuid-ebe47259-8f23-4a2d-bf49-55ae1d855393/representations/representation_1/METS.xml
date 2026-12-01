@@ -10,8 +10,8 @@
     <amdSec>
         <digiprovMD ID="uuid-572c2067-c1de-4206-b33c-7eae7301a36d">
             <mdRef LOCTYPE="URL" MDTYPE="PREMIS" xlink:type="simple"
-                xlink:href="./metadata/preservation/premis.xml" MIMETYPE="text/xml" SIZE="13577"
-                CREATED="2022-02-16T10:02:37.009+02:00" CHECKSUM="571b88da417bd555d99eaf74508fdfc3"
+                xlink:href="./metadata/preservation/premis.xml" MIMETYPE="text/xml" SIZE="17198"
+                CREATED="2022-02-16T10:02:37.009+02:00" CHECKSUM="96e1dfa4c1d9d5564fa1439a63e579b8"
                 CHECKSUMTYPE="MD5" />
         </digiprovMD>
     </amdSec>
